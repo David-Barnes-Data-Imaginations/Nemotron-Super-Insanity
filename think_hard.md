@@ -1,3 +1,25 @@
+Hello
+So this repo contains a project that I was working on previously on my old PC, but now transferred to my new DGX Spark.
+Since the DGX Spark has a blackwell unified memory architecture, it requires `nvcr` to run via Docker (instructions as to how I run it in the README).
+So i tried to copy the example I found on the official DGX Spark homepage: `https://build.nvidia.com/spark/nemo-fine-tune/instructions`.
+Then I followed the steps I have saved in my README, but when i get to step 5, but I get the giant error saved at: `error_file.md`
+
+I've been trying to fix it for hours, but even with the help of frontier models it's failing at the same point.
+We need to do some in depth research to:
+1. Collect a wide breadth of potential fixes from multiple sources on the web, ready for us to work through.
+2. Put together a plan of fixes for which I can try in this project.
+
+Useful links/file locations:
+The error I get in my `nvcr` docker when I run step 5 from the README: `error_file.md`
+SFT Training Script: `scripts/eval_sft_model.py`
+Official DGX Spark Nemo Guide: `https://build.nvidia.com/spark/nemo-fine-tune/instructions`
+Commands of how I run the project: `README.md`
+Some potential fix options I found with a small search: `./fix_options.md`
+Does that make sense?
+
+Thanks
+
+---
 
 Todo
 [✓] 
